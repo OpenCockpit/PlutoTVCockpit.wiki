@@ -31,7 +31,7 @@ Install the package `enigma2-plugin-extensions-plutotvcockpit`. It needs these p
 | `enigma2-plugin-extensions-epgimport` | importing the programme guide |
 | `enigma2-plugin-skincomponents-componentscockpit` | common screen components |
 | `enigma2-plugin-systemplugins-jobcockpit` | background jobs |
-| `python3-pycryptodome` | decrypting some streams |
+| `enigma2-plugin-systemplugins-streamproxycockpit` | the stream proxy: plays and records the streams |
 
 Your receiver needs a working internet connection. Pluto TV's offer depends on the country, see [Available countries](#available-countries).
 
@@ -72,7 +72,7 @@ The setting **Live TV mode** chooses where the streams come from. After changing
 
 | Mode | Description |
 |---|---|
-| **Stitcher** | Pluto TV's own servers. The plugin signs in for you when you zap, and a built-in proxy on the receiver prepares the stream (see below). |
+| **Stitcher** | Pluto TV's own servers. The plugin signs in for you when you zap, and the stream proxy (StreamProxyCockpit) on the receiver prepares the stream (see below). |
 | **JMP2 proxy** | Uses the jmp2.uk playlist service. |
 | **i.mjh.nz** | Uses the community playlist by Matt Huisman. |
 
@@ -213,4 +213,4 @@ Check the internet connection and the **VoD country**. Use BLUE to try another c
 The bouquet is only rewritten by an update. Press **GREEN**, or save the settings with a changed country or mode.
 
 **Reporting a problem.**
-Set **Log level** to *DEBUG* in the settings, reproduce the problem, and attach the Enigma2 debug log. Lines of the plugin start with `PTV:`. Set the level back afterwards.
+Set **Log level** to *DEBUG* in the settings, reproduce the problem, and attach the Enigma2 debug log. Lines of the plugin start with `PTV:`, those of the stream proxy with `SPC:`. Set the level back afterwards.
