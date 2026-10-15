@@ -63,25 +63,26 @@ Within a bouquet the channels are grouped by Pluto TV's categories (News, Movies
 - The bouquets, guide and picons are **rebuilt automatically every 5 hours**.
 - Press **GREEN** in the plugin at any time to update right away. With several countries selected you can update **All** or a single one.
 - The line *Live-TV Bouquet last updated* at the bottom of the main screen shows when the last update ran. If it says *needs updating*, press **GREEN**.
-- Changing the VoD country, the Live TV mode or a bouquet country in the settings starts an update when you save.
+- Changing the VoD country, the Stream source or a bouquet country in the settings starts an update when you save.
 - A country that returns no channels (Pluto TV not available there, or geo-blocked) is skipped. An update started from the plugin tells you; the automatic one only logs it.
 
-### Live TV mode
+### Stream source and stream proxy
 
-The setting **Live TV mode** chooses where the streams come from. After changing it, update the bouquet so the channels are rewritten.
+Two settings decide how the channels are played. They are independent of each other.
 
-| Mode | Description |
+The setting **Stream source** chooses where the streams come from. After changing it, update the bouquet so the channels are rewritten.
+
+| Source | Description |
 |---|---|
-| **Stitcher** | Pluto TV's own servers. The plugin signs in for you when you zap, and the stream proxy (StreamProxyCockpit) on the receiver prepares the stream (see below). |
-| **JMP2 proxy** | Uses the jmp2.uk playlist service. |
-| **i.mjh.nz** | Uses the community playlist by Matt Huisman. |
+| **Stitcher** | Pluto TV's own servers. The plugin signs in for you with a token of its own. |
+| **JMP2** | Uses the jmp2.uk redirect service. |
 
-With **Stitcher** the plugin handles the streams itself:
+The setting **Stream proxy** (on by default) chooses how the stream of the source reaches Enigma2:
 
-- Channels where picture and sound arrive as separate streams are combined into one.
-- Several recordings of the same channel share one connection to Pluto TV.
+- **On:** the channels are played and recorded through the stream proxy (StreamProxyCockpit) on the receiver. It looks the address up when you start a channel, combines channels where picture and sound arrive as separate streams, keeps the ad breaks from disturbing playback and recordings, and lets several recordings of the same channel share one connection.
+- **Off:** the bouquet holds the address of the source, which Enigma2 plays and records like any other IPTV stream.
 
-The other two modes hand a ready-made address to Enigma2, which plays and records it like any other IPTV stream.
+The bouquet of each proxy setting is kept, so switching it is quick. A bouquet that does not exist yet, or is older than 5 hours, is generated.
 
 ### Programme guide (EPG)
 
@@ -146,7 +147,8 @@ Open the settings with **MENU** in the plugin.
 |---|---|
 | **VoD country** | Country of the on-demand library. *Local* uses your own address. |
 | **Live-TV bouquet 1 ... 5** | One country per bouquet; leave at *None* for no bouquet. The next entry appears once the previous one is set. |
-| **Live TV mode** | Stream source: Stitcher, JMP2 proxy or i.mjh.nz. Update the bouquet after a change. |
+| **Stream proxy** | Play and record through the stream proxy (on by default) or hand the address of the source to Enigma2. |
+| **Stream source** | Where the streams come from: Stitcher or JMP2. Update the bouquet after a change. |
 | **Picon type** | Picon naming: service name, service reference, or none. |
 | **Automatic update check** | Check for a newer plugin version when the plugin is opened. |
 | **Data location** | Where the M3U and XMLTV files are stored (default `/etc/enigma2`). |
@@ -157,7 +159,7 @@ Buttons in the settings screen:
 | Key | Action |
 |---|---|
 | **LEFT / RIGHT** | Change the selected setting |
-| **GREEN** | Save. If a country or the Live TV mode changed, the bouquet is updated first. |
+| **GREEN** | Save. If a country or the Stream source changed, the bouquet is updated first. |
 | **YELLOW** | *Remove picons* (shown only when picons exist) |
 | **BLUE** | *Remove Live-TV Bouquet* (shown only when a Pluto TV bouquet exists). This also stops the automatic update. |
 | **EXIT / RED** | Leave; asks first if you changed something |
@@ -204,7 +206,7 @@ Press **GREEN** in the plugin and wait for the progress to finish. If you get *T
 Install the **EPGImport** plugin and update the bouquet again (**GREEN**).
 
 **A channel does not start.**
-Wait a few seconds; the first zap after a restart may need to sign in to Pluto TV first. If it keeps failing, update the bouquet. If you use *JMP2 proxy* or *i.mjh.nz*, try *Stitcher*, because those services can be down or out of date.
+Wait a few seconds; the first zap after a restart may need to sign in to Pluto TV first. If it keeps failing, update the bouquet. If you use *JMP2*, try *Stitcher*, because that service can be down or serve empty streams.
 
 **VoD shows no data.**
 Check the internet connection and the **VoD country**. Use BLUE to try another country.
