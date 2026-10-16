@@ -150,7 +150,7 @@ Open the settings with **MENU** in the plugin.
 | **Stream proxy** | Play and record through the stream proxy (on by default) or hand the address of the source to Enigma2. |
 | **Stream source** | Where the streams come from: Stitcher or JMP2. Update the bouquet after a change. |
 | **Picon type** | Picon naming: service name, service reference, or none. |
-| **Automatic update check** | Check for a newer plugin version when the plugin is opened. |
+| **Automatic update check** | Check for a newer version of the plugin and of StreamProxyCockpit when the plugin is opened. If there is one, you are asked whether to install it (both together if both have one). |
 | **Data location** | Where the M3U and XMLTV files are stored (default `/etc/enigma2`). |
 | **Log level** | How much the plugin writes to the debug log. Use *DEBUG* only when you look for a problem. |
 
