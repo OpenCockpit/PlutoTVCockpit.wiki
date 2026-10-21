@@ -108,9 +108,12 @@ Open the plugin to browse Pluto TV's on-demand library for your chosen country.
 
 The menu has three levels: **category → movie or series → season → episode**. For a movie you see a poster, the age rating (FSK), the length and the description; for a series you see the number of seasons.
 
+Instead of by category you can also see all titles in one list, sorted alphabetically (**TEXT**, see below). A title that is in several categories is listed once. Series work as in the category view: **OK** opens the seasons, and a season opens its episodes.
+
 | Key | Action |
 |---|---|
 | **OK** | Open a category, series or season; start a movie or episode |
+| **TEXT** | Switch between the category view and the list of all movies. The button bar shows the view you switch to (*Movie view* / *Category view*). |
 | **EXIT** | Go back one level; leave the plugin at the top level |
 | **BACK / PREVIOUS** | Go back one level |
 | **GREEN** | Create or update the Live-TV bouquet |
@@ -122,6 +125,7 @@ The menu has three levels: **category → movie or series → season → episode
 Notes:
 
 - *Change country* (BLUE) only affects the current visit. To change it permanently use the **VoD country** setting.
+- Switching the view (TEXT) always returns to the top of the chosen view. The plugin opens in the category view each time, and it keeps the chosen view when you change the country.
 - A series with just one season skips the season level.
 - The list shows how far you have watched a title. Playback always starts at the **beginning**; resuming at the last position is not available for Pluto TV's on-demand streams.
 - If a country shows *There is no data for ...*, Pluto TV is not available there or blocks your address.
