@@ -6,8 +6,6 @@ PlutoTVCockpit (PTV) brings [Pluto TV](https://pluto.tv) to your Enigma2 receive
 - **Video on Demand (VoD)**: browse and play Pluto TV's movies and series from a menu.
 - **Recording**: instant and timer recordings of live channels, like any other channel.
 
-![Live TV](pluto1.jpg)
-
 ## Contents
 
 1. [Installation](#installation)
@@ -42,6 +40,8 @@ There is a second entry, **Download PlutoTV bouquets, picons and EPG**, in the e
 ## Live TV
 
 Live channels are normal Enigma2 services. Pick them from the channel list, use the guide, set zap timers, record them.
+
+![Live TV](pluto1.jpg)
 
 ### Bouquets and countries
 
