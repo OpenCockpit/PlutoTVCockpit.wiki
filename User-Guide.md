@@ -22,18 +22,9 @@ PlutoTVCockpit (PTV) brings [Pluto TV](https://pluto.tv) to your Enigma2 receive
 
 ---
 
-## Requirements and installation
-
-Install the package `enigma2-plugin-extensions-plutotvcockpit`. It needs these packages, which your package manager installs with it:
-
-| Package | Used for |
-|---|---|
-| `enigma2-plugin-extensions-epgimport` | importing the programme guide |
-| `enigma2-plugin-skincomponents-componentscockpit` | common screen components |
-| `enigma2-plugin-systemplugins-jobcockpit` | background jobs |
-| `enigma2-plugin-systemplugins-streamproxycockpit` | the stream proxy: plays and records the streams |
-
-Your receiver needs a working internet connection. Pluto TV's offer depends on the country, see [Available countries](#available-countries).
+## Installation
+Follow these instructions to install PlutoTVCockpit:
+[Installation](https://opencockpit.github.io/PlutoTVCockpit)
 
 Restart Enigma2 after installing or updating the plugin.
 
