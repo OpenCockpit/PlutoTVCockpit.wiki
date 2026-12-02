@@ -23,8 +23,7 @@ PlutoTVCockpit (PTV) brings [Pluto TV](https://pluto.tv) to your Enigma2 receive
 ---
 
 ## Installation
-
-Install the package `enigma2-plugin-extensions-plutotvcockpit` by following this procedure:
+Follow these instructions to install PlutoTVCockpit:
 [Installation](https://opencockpit.github.io/PlutoTVCockpit)
 
 Restart Enigma2 after installing or updating the plugin.
